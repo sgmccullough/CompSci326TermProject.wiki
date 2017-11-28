@@ -7,17 +7,10 @@ Welcome to the Nugget Wiki!
 ### Team Overview
 Arwa Farrag (arwaGypt), Scott McCullough (mcculloughsco), Pinak Kapoor (pinakkapoor), Malachai Purgahn (mpurgahn), Emily Goroza (egoroza), Sangmin Yun (joeyun)
 
-Innovative Idea
+# Innovative Idea
 
 Nugget is a virtual pet website in which individual users can login, create and customize their own pet, and interact with others. Users of Nugget have the ability to create their own ‘Nugget’ and customize them to their hearts content. They can access the Store and purchase items to customize their Nugget, and interact with other users through the Chat feature. The site largely functions as an interactive social network of these Nuggets. Nugget takes inspiration from 2000s based pet websites such as Neopets, Webkinz or Club Penguin in that users login and interact with each other. Where our application differs is that it focuses less on the ‘game’ part of these sites and focuses on the customization/social aspect. Granted, our site still features a ‘battle arena’ in which users compete and wager their Coins.
 
-Implementation Updates (Project 2)
-
-Our application is a virtual pet site in which users can create a Nugget and interact with other Nuggets through battles. Two aspects of our project that have changed slightly comes down to battles and chat features. The issues we foresee with these two aspects of our project is dynamic updating of a given user’s view. For example, implementing chat so that when one user posts a message, the receiver sees the message without refreshing the page might be difficult to implement. These are things that might be implemented in the final submission, but might not due to complexity.
-
-Implementation Updates (Project 3)
-
-Our application now supports user signup and login and dynamic data display by session. Much of the functionality of our application is broken due to forms not working properly, but we aim to have that completed by the due date of the project. The login/logout largely is based around the default Django authentication system. Where things were a little tricky was with our index page and our User model. The index page contains both the login and signup form, so configuring those two forms to work simultaneously was a challenge, but works. Secondly, we had created a User model that contains data that extends and exists separately from Django’s User. We made Django’s user push data into our User (now named Profile) and everything works fine. We aim to on top of finishing the forms, implement some form of chat functionality through an API.
 
 Important Data
 
