@@ -2,9 +2,9 @@ Welcome to the Nugget Wiki!
 
 # // TODO: Team Name
 
-# Nugget
+## Nugget
 
-# Team Overview
+### Team Overview
 Arwa Farrag (arwaGypt), Scott McCullough (mcculloughsco), Pinak Kapoor (pinakkapoor), Malachai Purgahn (mpurgahn), Emily Goroza (egoroza), Sangmin Yun (joeyun)
 
 Innovative Idea
