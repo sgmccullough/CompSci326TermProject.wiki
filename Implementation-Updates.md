@@ -1,0 +1,7 @@
+# (Project 2)
+
+Our application is a virtual pet site in which users can create a Nugget and interact with other Nuggets through battles. Two aspects of our project that have changed slightly comes down to battles and chat features. The issues we foresee with these two aspects of our project is dynamic updating of a given user’s view. For example, implementing chat so that when one user posts a message, the receiver sees the message without refreshing the page might be difficult to implement. These are things that might be implemented in the final submission, but might not due to complexity.
+
+# (Project 3)
+
+Our application now supports user signup and login and dynamic data display by session. Much of the functionality of our application is broken due to forms not working properly, but we aim to have that completed by the due date of the project. The login/logout largely is based around the default Django authentication system. Where things were a little tricky was with our index page and our User model. The index page contains both the login and signup form, so configuring those two forms to work simultaneously was a challenge, but works. Secondly, we had created a User model that contains data that extends and exists separately from Django’s User. We made Django’s user push data into our User (now named Profile) and everything works fine. We aim to on top of finishing the forms, implement some form of chat functionality through an API.
