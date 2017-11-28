@@ -1,0 +1,7 @@
+Since our application functions as a sort of social network, the amount of data our application deals with is as limitless as we want. However, the main data that our application uses is the following:
+
+Firstly, user data (email, username, password, name, etc) will be stored to differentiate every user and ensure account security.
+Besides user login/personal information, Nugget customization is probably the most important data that we store. The current configuration of a user’s Nugget, as well as the contents of their inventory is important since our entire website functions around these Nuggets.
+Birthday (not birthdate) of each user to give them some sort of event/reward for logging in on their birthday. For example, if you log in on your birthday, you may get a special hat to customize your Nugget with.
+The number of Coins a user has. Coins form the backbone of the economy of Nugget, and users gain and lose Coins through various activities such as purchasing items from the Store to customize their Nugget. Maintaining a record of their Coin balance and also a certain amount of previous balances will allow for the maintenance of said economy.
+Chat history is another form of data that we store so that users can see what they have said to other players if they so want to. We might also maintain a record of what users say should any issues arise about the content of said messages.
